@@ -1,0 +1,243 @@
+
+*** Running vivado
+    with args -log tb_riscv.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source tb_riscv.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Jun 10 16:39:38 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source tb_riscv.tcl -notrace
+create_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:10 . Memory (MB): peak = 565.984 ; gain = 225.168
+Command: synth_design -top tb_riscv -part xcve2002-sbva484-1LHP-i-L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcve2002'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcve2002'
+validate_noc  -part xcve2002-sbva484-1LHP-i-L -no_compile 
+INFO: [Vivado 12-29114] Run validate_noc command, to invoke NoC compiler, catch the DRC at design entry & populate the project level NoC view
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1111.340 ; gain = 538.039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1229.637 ; gain = 656.336
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1229.637 ; gain = 656.336
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1229.637 ; gain = 656.336
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1229.637 ; gain = 0.000
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1229.637 ; gain = 656.336
+validate_noc: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1229.637 ; gain = 659.711
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1229.637 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'tb_riscv' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v:1]
+WARNING: [Synth 8-11581] system task call 'finish' not supported [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v:22]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v:6]
+INFO: [Synth 8-6157] synthesizing module 'riscv_top' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/riscv_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pc' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:1]
+INFO: [Synth 8-6157] synthesizing module 'instruction_memory' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'instruction_memory' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:16]
+INFO: [Synth 8-6157] synthesizing module 'control_unit' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:100]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:118]
+INFO: [Synth 8-6155] done synthesizing module 'control_unit' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:100]
+INFO: [Synth 8-6157] synthesizing module 'register_file' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'register_file' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:38]
+INFO: [Synth 8-6157] synthesizing module 'alu' [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'riscv_top' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/riscv_top.v:1]
+WARNING: [Synth 8-85] always block has no event control specified [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'tb_riscv' (0#1) [D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v:1]
+WARNING: [Synth 8-7129] Port addr[31] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[7] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[6] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module instruction_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module instruction_memory is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1255.516 ; gain = 25.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1255.516 ; gain = 25.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcve2002-sbva484-1LHP-i-L
+INFO: [Synth 8-6742] Reading net delay rules and data
+INFO: [Device 21-403] Loading part xcve2002-sbva484-1LHP-i-L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1255.516 ; gain = 25.879
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6904] The RAM "register_file:/reg_mem_reg" of size (depth=32 x width=32) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1255.516 ; gain = 25.879
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 1     
++---RAMs : 
+	             1024 Bit	(32 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   7 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 4     
+	   3 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:44)
+BRAMs: 48 (col length: RAMB18 48 RAMB36 24)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6904] The RAM "tb_riscv/DUT/U4/reg_mem_reg" of size (depth=16 x width=32) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "tb_riscv/DUT/U4/reg_mem_reg" of size (depth=16 x width=32) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1468.941 ; gain = 239.305
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1468.941 ; gain = 239.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11322] No global retiming is needed without any clock constraint
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1469.473 ; gain = 239.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11322] No global retiming is needed without any clock constraint
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 31 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+Synthesis Optimization Complete : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1718.293 ; gain = 488.656
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1718.293 ; gain = 0.000
+INFO: [Constraints 18-6358] GCLK_DESKEW_DEFAULT not specified in Clock Expansion Window constraints config file for device xcve2002.  GCLK Deskew mode will be Off and cannot be enabled via GCLK_DESKEW override.
+INFO: [Constraints 18-5720] The default GCLK Deskew mode is Off.
+INFO: [Device 21-9335] Optimized delay calculation is enabled for this device.
+INFO: [Constraints 18-13227] Created floorplan with Advanced Flow Feature Set
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1848.820 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 28bd7c36
+INFO: [Common 17-83] Releasing license: Synthesis
+33 Infos, 31 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:49 ; elapsed = 00:00:55 . Memory (MB): peak = 1848.820 ; gain = 1282.836
+INFO: [Common 17-1381] The checkpoint 'D:/Users/Dell/RISCV/RISCV.runs/synth_1/tb_riscv.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file tb_riscv_utilization_synth.rpt -pb tb_riscv_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jun 10 16:40:50 2026...

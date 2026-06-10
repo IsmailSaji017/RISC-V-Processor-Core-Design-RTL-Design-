@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/Users/Dell/RISCV/RISCV.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/RISC_V.v,1781090526,verilog,,D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/riscv_top.v,,alu;control_unit;instruction_memory;pc;register_file,,,../../../../../../../vivado1/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/riscv_top.v,1781090524,verilog,,D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v,,riscv_top,,,../../../../../../../vivado1/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/Users/Dell/RISCV/RISCV.srcs/sources_1/new/tb_risc.v,1781089770,verilog,,,,tb_riscv,,,../../../../../../../vivado1/2025.2/Vivado/data/rsb/busdef,,,,,
