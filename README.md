@@ -8,9 +8,9 @@ The design includes essential modules such as Program Counter (PC), Instruction 
 This project helped build practical knowledge of processor architecture, RTL design, Verilog coding, and digital system verification
 
 # Tool Used
-Verilog HDL
-Xilinx Vivado
-RTL Design & Simulation
+* Verilog HDL
+* Xilinx Vivado
+* RTL Design & Simulation
 
 
 # Synthesized Design
